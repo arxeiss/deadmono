@@ -18,14 +18,14 @@ jobs:
               uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1 - https://github.com/actions/checkout/releases
 
             - name: Set up Go
-              uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0 - https://github.com/actions/setup-go/releases
+              uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0 - https://github.com/actions/setup-go/releases
               with:
                   go-version-file: go.mod
 
             - name: Run GolangCI-Lint Scanner
               uses: golangci/golangci-lint-action@ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a # v9.3.0 - https://github.com/golangci/golangci-lint-action/releases
               with:
-                  version: v2.13.2 # renovate: datasource=github-releases,depName=golangci/golangci-lint
+                  version: v2.16.0 # renovate: datasource=github-releases,depName=golangci/golangci-lint
 
     test:
         name: Test and coverage
@@ -35,7 +35,7 @@ jobs:
               uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1 - https://github.com/actions/checkout/releases
 
             - name: Set up Go
-              uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0 - https://github.com/actions/setup-go/releases
+              uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0 - https://github.com/actions/setup-go/releases
               with:
                   go-version-file: go.mod
 
